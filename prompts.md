@@ -1,0 +1,2 @@
+give me a web app game for toddler (4-5 yo) to learn tajweed
+the game must be engaging and exciting like "Super Bear Adventure" game like this: "https://play.google.com/store/apps/details?id=com.Earthkwak.Platformer" with concept to learn problem solving, critical thinking and also can learn tajweed, plan it properly, be a great game developer but also a great product manager with deep correct understanding about correct islamic teaching to learn tajwid.
